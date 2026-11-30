@@ -1,0 +1,6 @@
+linux 
+git 
+github 
+maven 
+docker 
+k8s 
